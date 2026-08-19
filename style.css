@@ -1,0 +1,384 @@
+
+/* ================================
+   BASIC RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ================================
+   PAGE BACKGROUND
+================================ */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    /* Gradient background - Bonus */
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    padding: 20px;
+}
+
+
+/* ================================
+   PROFILE CARD
+================================ */
+
+.profile-card {
+    width: 400px;
+    max-width: 100%;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    padding: 35px 30px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+
+    /* Smooth card animation */
+    transition: 0.4s ease;
+}
+
+
+/* Card hover effect - Bonus */
+
+.profile-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ================================
+   PROFILE IMAGE
+================================ */
+
+.profile-image {
+    position: relative;
+
+    width: 180px;
+    height: 180px;
+
+    margin: 0 auto 25px;
+}
+
+
+/* Actual profile picture */
+
+.profile-image img {
+    width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #4facfe;
+
+    display: block;
+
+    transition: 0.4s ease;
+}
+
+
+/* Image hover */
+
+.profile-image img:hover {
+    transform: scale(1.05);
+}
+
+
+/* ================================
+   AVAILABLE STATUS DOT
+   BONUS FEATURE
+================================ */
+
+.status-dot {
+    position: absolute;
+
+    width: 22px;
+    height: 22px;
+
+    background: #2ecc71;
+
+    border: 4px solid white;
+
+    border-radius: 50%;
+
+    right: 5px;
+    bottom: 8px;
+}
+
+
+/* ================================
+   NAME
+================================ */
+
+.profile-card h1 {
+    font-size: 30px;
+
+    color: #222;
+
+    margin-bottom: 8px;
+
+    font-weight: 700;
+}
+
+
+/* ================================
+   TITLE
+================================ */
+
+.profile-card h2 {
+    font-size: 20px;
+
+    color: #2878c8;
+
+    margin-bottom: 15px;
+
+    font-weight: 600;
+}
+
+
+/* ================================
+   BIO
+================================ */
+
+.bio {
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: #555;
+
+    margin-bottom: 25px;
+}
+
+
+/* ================================
+   SKILLS
+================================ */
+
+.skills {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Skill pill badges */
+
+.skills span {
+    background: #e3f2fd;
+
+    color: #1976d2;
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    border: 1px solid #90caf9;
+
+    cursor: default;
+
+    /* Smooth hover transition */
+
+    transition: all 0.3s ease;
+}
+
+
+/* Skill hover effect */
+
+.skills span:hover {
+    background: #1976d2;
+
+    color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 12px rgba(25, 118, 210, 0.3);
+}
+
+
+/* ================================
+   AVAILABLE FOR WORK
+================================ */
+
+.available {
+    color: #249447;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+
+/* Green dot before text */
+
+.available::first-letter {
+    color: #2ecc71;
+}
+
+
+/* ================================
+   BUTTON CONTAINER
+================================ */
+
+.buttons {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.btn {
+    text-decoration: none;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    display: inline-block;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Button hover */
+
+.btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ================================
+   GITHUB BUTTON
+================================ */
+
+.github {
+    background: #171717;
+
+    color: white;
+}
+
+.github:hover {
+    background: #333;
+}
+
+
+/* ================================
+   LINKEDIN BUTTON
+================================ */
+
+.linkedin {
+    background: #0a66c2;
+
+    color: white;
+}
+
+.linkedin:hover {
+    background: #004182;
+}
+
+
+/* ================================
+   EMAIL BUTTON
+================================ */
+
+.email {
+    background: #4facfe;
+
+    color: white;
+}
+
+.email:hover {
+    background: #2878c8;
+}
+
+
+/* ================================
+   MOBILE RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .profile-card {
+        width: 100%;
+
+        padding: 30px 20px;
+    }
+
+    .profile-image {
+        width: 150px;
+        height: 150px;
+    }
+
+    .profile-image img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .profile-card h1 {
+        font-size: 25px;
+    }
+
+    .profile-card h2 {
+        font-size: 18px;
+    }
+
+    .bio {
+        font-size: 15px;
+    }
+
+    .btn {
+        padding: 10px 15px;
+    }
+}
